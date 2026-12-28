@@ -1,3 +1,3 @@
-include LICENSE README.md CHANGELOG.md
+include LICENSE NOTICE LICENSES/Apache-2.0.txt README.md CHANGELOG.md
 recursive-include nlpcda/data *.txt
 recursive-include tests *.py

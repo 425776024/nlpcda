@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Adopt the [MIT + No Capture License (MITNC-1.1)](LICENSE) for nlpcda.
+  Earlier releases retain their original licenses. See [NOTICE](NOTICE) for
+  third-party contributions that remain under Apache-2.0.
+
 ## 2.5.9 - 2026-10-30
 
 ### Added

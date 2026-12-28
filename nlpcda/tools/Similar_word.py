@@ -1,5 +1,6 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
+# Modified by the nlpcda maintainers after blmoistawinde's synonym filter (see NOTICE).
 
 from nlpcda.config import similarword_path
 from nlpcda.tools.Basetool import Basetool

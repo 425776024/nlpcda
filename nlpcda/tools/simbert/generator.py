@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Modified by the nlpcda maintainers after Xiang Long's decorator update (see NOTICE).
 import os
 
 import numpy as np

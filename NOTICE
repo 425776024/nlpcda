@@ -1,0 +1,13 @@
+nlpcda
+
+The project as a whole is distributed under MITNC-1.1 (see LICENSE).
+This change does not revoke rights granted under earlier licenses.
+
+The following contributions remain under the Apache License, Version 2.0
+(see LICENSES/Apache-2.0.txt), to the extent incorporated in this version.
+The nlpcda maintainers subsequently modified both files.
+
+* blmoistawinde, 2021, synonym filtering in nlpcda/tools/Similar_word.py
+  https://github.com/425776024/nlpcda/commit/6697254cb684c0a621b90bfb54d443516255fd90
+* Xiang Long, 2022, bert4keras decorator in nlpcda/tools/simbert/generator.py
+  https://github.com/425776024/nlpcda/commit/b02d622e9c3b03d03d65a6a1369bb5d9210a17fd

@@ -1,5 +1,11 @@
 # NLP Chinese Data Augmentation 一键中文数据增强工具
 
+当前源码采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。这是源码可见许可，未获 OSI 开源认证。
+符合许可条件的用户可使用、修改、分发和商用。第 2 条按行为界定受限制的主体，
+禁止其抓取、训练、蒸馏或评测等使用。其他独立用户仍可按第 2(d) 条使用第三方 AI 服务。
+
+已发布的版本沿用各自随附的许可。历史第三方贡献的授权见 [NOTICE](NOTICE)。
+
 使用：`pip install nlpcda`
 
 Python >=3.10。已有安装可运行 `python -m pip install --upgrade nlpcda`。
@@ -16,7 +22,7 @@ SimBERT 仅在实例化时加载独立安装的模型依赖。完整说明见 [C
 每个实例有独立的随机状态和用户词典。同样的输入、配置和调用顺序可复现结果，
 但结果不保证与旧版逐字相同。
 
-开源不易，欢迎 star🌟
+欢迎 star🌟
 
 pypi:https://pypi.org/project/nlpcda/
 
