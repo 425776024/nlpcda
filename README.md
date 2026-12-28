@@ -1,14 +1,17 @@
 # NLP Chinese Data Augmentation 一键中文数据增强工具
 
-当前源码采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。这是源码可见许可，未获 OSI 开源认证。
+需要 Python 3.10 或更高版本。**2.5.10 仅在 GitHub 提供，未发布到 PyPI。**
+
+- 安装 GitHub 版 2.5.10：`python -m pip install https://github.com/425776024/nlpcda/archive/refs/tags/v2.5.10.zip`
+- 安装或更新 [PyPI 版](https://pypi.org/project/nlpcda/)：`python -m pip install --upgrade nlpcda`
+
+### 2.5.10 许可更新
+
+从 2.5.10 起，nlpcda 采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。这是源码可见许可，未获 OSI 开源认证。
 符合许可条件的用户可使用、修改、分发和商用。第 2 条按行为界定受限制的主体，
 禁止其抓取、训练、蒸馏或评测等使用。其他独立用户仍可按第 2(d) 条使用第三方 AI 服务。
 
-已发布的版本沿用各自随附的许可。历史第三方贡献的授权见 [NOTICE](NOTICE)。
-
-使用：`pip install nlpcda`
-
-Python >=3.10。已有安装可运行 `python -m pip install --upgrade nlpcda`。
+本次更新未改变数据增强功能。旧版本沿用各自随附的许可。历史第三方贡献的授权见 [NOTICE](NOTICE)。
 
 ### 2.5.9 基础维护更新
 

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.5.10 - 2026-12-28
 
 - Adopt the [MIT + No Capture License (MITNC-1.1)](LICENSE) for nlpcda.
   Earlier releases retain their original licenses. See [NOTICE](NOTICE) for
